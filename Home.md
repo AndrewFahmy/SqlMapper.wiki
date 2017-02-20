@@ -4,7 +4,7 @@
 
 
 ##How To Use
-* [Creating a Context](docs/context.md)
-* [Adding Repositories] (docs/creating_repositories.md)
-* [Context Level Methods](docs/context_methods.md)
-* [Repository Level Methods](docs/repository_methods.md)
+* [Creating a Context](https://github.com/AndrewFahmy/SqlMapper/tree/master/docs/context.md)
+* [Adding Repositories] (https://github.com/AndrewFahmy/SqlMapper/tree/master/docs/creating_repositories.md)
+* [Context Level Methods](https://github.com/AndrewFahmy/SqlMapper/tree/master/docs/context_methods.md)
+* [Repository Level Methods](https://github.com/AndrewFahmy/SqlMapper/tree/master/docs/repository_methods.md)
